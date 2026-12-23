@@ -4,5 +4,5 @@ int main()
 {
 	cout << "Hello World";
 	cout << "Hello git";
-	cout << "Hello CS";
+	cout << "Hello CS from master";
 }
